@@ -11,7 +11,10 @@
       "Bash(git add *)",
       "Bash(git commit -q -m 'chore: initialisation du projet \\(Vite + React + TypeScript + Tailwind\\) *)",
       "Bash(git commit -q -m 'feat: navbar, footer, routing et landing page complète *)",
-      "Bash(git commit -q -m 'feat: ajout carte interactive Dakar et application citoyen *)"
+      "Bash(git commit -q -m 'feat: ajout carte interactive Dakar et application citoyen *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(git commit -q -m 'feat: tableau de bord municipal et page partenaires *)"
     ]
   }
 }
