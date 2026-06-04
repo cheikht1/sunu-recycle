@@ -12,3 +12,8 @@ yarn-error.log*
 
 # Outils locaux Claude Code
 .claude/
+
+# Artefacts de build TypeScript
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
