@@ -1,0 +1,46 @@
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-sand text-forest-900 antialiased;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-forest-600 text-white shadow-card hover:bg-forest-700 hover:shadow-card-hover active:scale-[0.98];
+  }
+  .btn-accent {
+    @apply btn bg-gold-400 text-forest-900 shadow-card hover:bg-gold-300 active:scale-[0.98];
+  }
+  .btn-outline {
+    @apply btn border-2 border-forest-600 text-forest-600 hover:bg-forest-50;
+  }
+  .card {
+    @apply rounded-2xl bg-white p-5 shadow-card;
+  }
+  .input {
+    @apply w-full rounded-xl border border-forest-100 bg-white px-4 py-3 text-forest-900 outline-none transition focus:border-forest-400 focus:ring-2 focus:ring-forest-200;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-semibold text-forest-700;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-medium;
+  }
+}
+
+/* Leaflet : la carte doit avoir une hauteur explicite */
+.leaflet-container {
+  font-family: inherit;
+}

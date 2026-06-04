@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(git init *)",
+      "Bash(git symbolic-ref *)",
+      "Bash(git config *)",
+      "Bash(mkdir -p src/components src/pages src/data src/lib src/i18n public .github/workflows)",
+      "Bash(git add *)",
+      "Bash(git commit -q -m 'chore: initialisation du projet \\(Vite + React + TypeScript + Tailwind\\) *)"
+    ]
+  }
+}
