@@ -14,7 +14,8 @@
       "Bash(git commit -q -m 'feat: ajout carte interactive Dakar et application citoyen *)",
       "Bash(npm install *)",
       "Bash(npm run *)",
-      "Bash(git commit -q -m 'feat: tableau de bord municipal et page partenaires *)"
+      "Bash(git commit -q -m 'feat: tableau de bord municipal et page partenaires *)",
+      "Bash(git commit -q -m 'docs: README complet, licence MIT et workflow de déploiement GitHub Pages *)"
     ]
   }
 }
